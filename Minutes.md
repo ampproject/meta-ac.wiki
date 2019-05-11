@@ -1,6 +1,4 @@
-# AMP F2F 2019-03-27/28 in London
-
-**Agenda:** https://github.com/ampproject/meta-ac/issues/22
+# Minutes
 
 ## Day 1
 
